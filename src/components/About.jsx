@@ -39,10 +39,10 @@ const About = () => {
           {/* Bio Section */}
           <div className="space-y-6 text-lg text-textMuted leading-relaxed">
             <p>
-              I'm a final-year Computer Science Engineering student at Buddha Institute of Technology, Gorakhpur, graduating in June 2026 with a CGPA of 7.4. I'm passionate about applying Machine Learning and Data Analytics to solve real business problems — from building a Random Forest price prediction engine with 85%+ accuracy to creating interactive Power BI dashboards that drive operational insights.
+              I'm a Computer Science Engineering Graduate with a strong foundation in Data Science, Machine Learning, Analytics, and Full-Stack Development. I enjoy building intelligent systems that transform raw data into meaningful business insights and scalable software solutions.
             </p>
             <p>
-              I'm actively seeking roles as a <strong className="text-textPrimary font-medium">Data Science Analyst</strong>, <strong className="text-textPrimary font-medium">ML Engineer</strong>, or <strong className="text-textPrimary font-medium">Data Analyst</strong> where I can contribute to data-driven decision making from day one.
+              I'm actively seeking roles as a <strong className="text-textPrimary font-medium">Data Science Analyst</strong>, <strong className="text-textPrimary font-medium">ML Engineer</strong>, <strong className="text-textPrimary font-medium">Data Analyst</strong>, <strong className="text-textPrimary font-medium">Business Analyst</strong>, or <strong className="text-textPrimary font-medium">Software Development Engineer</strong> where I can contribute to data-driven decision making and robust software architecture from day one.
             </p>
           </div>
 

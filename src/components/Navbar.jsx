@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X, Download } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
+import { GithubIcon, LinkedinIcon } from './icons/BrandIcons';
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -61,12 +62,13 @@ const Navbar = () => {
               ))}
             </ul>
             <a 
-              href="/resume.pdf" 
-              download
+              href="https://drive.google.com/file/d/1ZXEs831034G8uFCLIptdQX7XObWTQwVm/view?usp=sharing" 
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-4 py-2 rounded-lg border border-primary text-primary hover:bg-primary/10 transition-colors font-medium text-sm"
+              aria-label="View Resume"
             >
-              <Download size={16} />
-              Resume
+              View Resume
             </a>
           </nav>
 
@@ -96,12 +98,21 @@ const Navbar = () => {
           ))}
           <li className="pt-2">
             <a 
-              href="/resume.pdf" 
-              download
+              href="https://drive.google.com/file/d/1ZXEs831034G8uFCLIptdQX7XObWTQwVm/view?usp=sharing" 
+              target="_blank"
+              rel="noopener noreferrer"
               className="flex items-center justify-center gap-2 w-full px-4 py-2 rounded-lg border border-primary text-primary hover:bg-primary/10 transition-colors font-medium"
+              aria-label="View Resume"
             >
-              <Download size={18} />
-              Download Resume
+              View Resume
+            </a>
+          </li>
+          <li className="pt-4 pb-2 flex justify-center gap-6">
+            <a href="https://github.com/sabhisheksingh" target="_blank" rel="noopener noreferrer" className="text-textMuted hover:text-primary transition-colors" aria-label="GitHub">
+              <GithubIcon size={24} />
+            </a>
+            <a href="https://www.linkedin.com/in/sabhisheksingh" target="_blank" rel="noopener noreferrer" className="text-textMuted hover:text-secondary transition-colors" aria-label="LinkedIn">
+              <LinkedinIcon size={24} />
             </a>
           </li>
         </ul>

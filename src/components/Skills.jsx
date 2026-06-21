@@ -8,7 +8,7 @@ const Skills = () => {
       color: 'text-amber-400',
       bgBorder: 'border-amber-400/20',
       bgHover: 'hover:border-amber-400/50',
-      skills: ['Python', 'SQL', 'JavaScript', 'TypeScript', 'C++', 'HTML', 'CSS']
+      skills: ['Python', 'Java', 'JavaScript', 'SQL', 'C++', 'HTML', 'CSS']
     },
     {
       title: 'Data Science & Machine Learning',

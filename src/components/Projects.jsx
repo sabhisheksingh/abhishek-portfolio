@@ -5,6 +5,24 @@ import { GithubIcon } from './icons/BrandIcons';
 const Projects = () => {
   const projects = [
     {
+      title: 'Lumière — Women\'s Fashion & Beauty E-Commerce Platform',
+      featured: true,
+      description: 'A production-ready full-stack e-commerce platform for women\'s fashion, beauty, skincare, and accessories featuring authentication, payments, order management, product management, and admin analytics.',
+      highlights: [
+        '🛍️ Complete e-commerce ecosystem with customer and admin portals',
+        '🔐 JWT Authentication with role-based access control',
+        '💳 Razorpay and Stripe payment integration',
+        '☁️ Cloudinary image upload and management',
+        '❤️ Wishlist, Reviews, Ratings, Coupons, and Order Tracking',
+        '📧 Automated email notifications using Nodemailer',
+        '📊 Admin Dashboard for products, orders, users, and analytics',
+        '🚀 Production deployment architecture using Vercel, Render, and MongoDB Atlas'
+      ],
+      tech: ['React 18', 'Vite', 'Tailwind CSS', 'Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'JWT', 'Razorpay', 'Stripe', 'Cloudinary', 'Nodemailer'],
+      github: 'https://github.com/sabhisheksingh/lumiere-ecommerce',
+      demo: '#'
+    },
+    {
       title: 'Stay Ready – Intelligent Property Booking Platform',
       featured: true,
       description: 'Full-stack vacation rental platform with ML-powered price prediction.',
@@ -15,7 +33,7 @@ const Projects = () => {
         '🏗️ Scalable 3-tier architecture: Frontend / Backend / ML Service'
       ],
       tech: ['React', 'TypeScript', 'Node.js', 'FastAPI', 'Scikit-Learn', 'MongoDB', 'Tailwind CSS', 'Razorpay'],
-      github: 'https://github.com/',
+      github: 'https://github.com/sabhisheksingh/stay-ready',
       demo: '#'
     },
     {
@@ -28,19 +46,7 @@ const Projects = () => {
         '💡 Generated actionable business insights improving operational understanding'
       ],
       tech: ['Python', 'Power BI', 'Pandas', 'NumPy', 'Excel'],
-      github: 'https://github.com/',
-    },
-    {
-      title: 'Smart Waste Management & Segregation System',
-      featured: false,
-      description: 'IoT-based sensor automation system for smart waste segregation.',
-      highlights: [
-        '🔧 Sensor-based automation for dry/wet waste classification',
-        '🌱 Focused on environmental sustainability and waste management education',
-        '💡 Demonstrated real-time embedded decision logic using Arduino'
-      ],
-      tech: ['IoT', 'Arduino', 'Sensors', 'Embedded Systems'],
-      github: 'https://github.com/',
+      github: 'https://github.com/sabhisheksingh/blinkit-analysis',
     },
     {
       title: 'Driver Drowsiness Detection System',
@@ -52,7 +58,19 @@ const Projects = () => {
         '🧠 ML classification model trained on facial landmark data'
       ],
       tech: ['Python', 'OpenCV', 'Machine Learning'],
-      github: 'https://github.com/',
+      github: 'https://github.com/sabhisheksingh/drowsiness-detection',
+    },
+    {
+      title: 'Smart Waste Management & Segregation System',
+      featured: false,
+      description: 'IoT-based sensor automation system for smart waste segregation.',
+      highlights: [
+        '🔧 Sensor-based automation for dry/wet waste classification',
+        '🌱 Focused on environmental sustainability and waste management education',
+        '💡 Demonstrated real-time embedded decision logic using Arduino'
+      ],
+      tech: ['IoT', 'Arduino', 'Sensors', 'Embedded Systems'],
+      github: 'https://github.com/sabhisheksingh/smart-waste',
     }
   ];
 
@@ -72,7 +90,7 @@ const Projects = () => {
             <div 
               key={idx} 
               className={`glass-card p-8 rounded-2xl flex flex-col h-full group transition-all duration-300 hover:-translate-y-2 relative overflow-hidden ${
-                project.featured ? 'border-primary/50 shadow-[0_0_30px_rgba(99,102,241,0.15)] ring-1 ring-primary/20' : 'hover:border-borderMuted/80'
+                project.featured ? 'border-primary/50 shadow-[0_0_30px_rgba(99,102,241,0.15)] ring-1 ring-primary/20 md:col-span-2' : 'hover:border-borderMuted/80'
               }`}
             >
               {project.featured && (

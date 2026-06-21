@@ -59,23 +59,24 @@ const Hero = () => {
             </a>
             
             <a 
-              href="/resume.pdf"
-              download
+              href="https://drive.google.com/file/d/1ZXEs831034G8uFCLIptdQX7XObWTQwVm/view?usp=sharing"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="View Resume"
               className="px-8 py-3 rounded-lg border border-borderMuted hover:border-primary/50 text-textPrimary hover:text-primary bg-surface/50 backdrop-blur-sm transition-all duration-300 flex items-center gap-2 w-full sm:w-auto justify-center"
             >
-              <Download size={18} />
-              Download Resume
+              View Resume
             </a>
           </div>
 
           <div className="flex items-center justify-center gap-6">
-            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" className="p-3 rounded-full bg-surface/50 border border-borderMuted text-textMuted hover:text-primary hover:border-primary/50 transition-all duration-300 hover:-translate-y-1">
+            <a href="https://github.com/sabhisheksingh" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" className="p-3 rounded-full bg-surface/50 border border-borderMuted text-textMuted hover:text-primary hover:border-primary/50 transition-all duration-300 hover:-translate-y-1">
               <GithubIcon size={24} />
             </a>
-            <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" className="p-3 rounded-full bg-surface/50 border border-borderMuted text-textMuted hover:text-secondary hover:border-secondary/50 transition-all duration-300 hover:-translate-y-1">
+            <a href="https://www.linkedin.com/in/sabhisheksingh" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" className="p-3 rounded-full bg-surface/50 border border-borderMuted text-textMuted hover:text-secondary hover:border-secondary/50 transition-all duration-300 hover:-translate-y-1">
               <LinkedinIcon size={24} />
             </a>
-            <a href="mailto:sabhisheksingh9839@gmail.com" className="p-3 rounded-full bg-surface/50 border border-borderMuted text-textMuted hover:text-primary hover:border-primary/50 transition-all duration-300 hover:-translate-y-1">
+            <a href="mailto:sabhisheksingh9839@gmail.com" aria-label="Send Email" className="p-3 rounded-full bg-surface/50 border border-borderMuted text-textMuted hover:text-primary hover:border-primary/50 transition-all duration-300 hover:-translate-y-1">
               <Mail size={24} />
             </a>
           </div>

@@ -27,21 +27,9 @@ const Education = () => {
                 <h4 className="text-xl font-bold text-textPrimary">B.Tech – Computer Science & Engineering</h4>
                 <p className="text-primary font-medium mb-1">Buddha Institute of Technology, Gorakhpur (AKTU)</p>
                 <div className="flex flex-wrap items-center gap-3 text-sm text-textMuted mb-3 font-mono">
-                  <span>2022 – June 2026</span>
+                  <span>2022 – 2026</span>
                   <span className="w-1 h-1 rounded-full bg-borderMuted"></span>
                   <span className="text-emerald-400 font-bold bg-emerald-400/10 px-2 py-0.5 rounded">CGPA: 7.4</span>
-                </div>
-              </div>
-
-              {/* 12th */}
-              <div className="relative pl-8">
-                <div className="absolute w-4 h-4 bg-secondary rounded-full -left-[8.5px] top-1.5 ring-4 ring-background"></div>
-                <h4 className="text-xl font-bold text-textPrimary">Intermediate (12th) – UP Board</h4>
-                <p className="text-secondary font-medium mb-1">St. Andrews Inter College, Gorakhpur</p>
-                <div className="flex flex-wrap items-center gap-3 text-sm text-textMuted font-mono">
-                  <span>2022</span>
-                  <span className="w-1 h-1 rounded-full bg-borderMuted"></span>
-                  <span>59.2%</span>
                 </div>
               </div>
             </div>

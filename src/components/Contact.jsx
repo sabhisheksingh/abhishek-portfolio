@@ -14,15 +14,15 @@ const Contact = () => {
     {
       icon: <LinkedinIcon size={24} />,
       label: 'LinkedIn',
-      value: 'linkedin.com/in/abhishek',
-      href: 'https://linkedin.com/',
+      value: 'linkedin.com/in/sabhisheksingh',
+      href: 'https://www.linkedin.com/in/sabhisheksingh',
       hoverColor: 'group-hover:text-secondary group-hover:border-secondary/50'
     },
     {
       icon: <GithubIcon size={24} />,
       label: 'GitHub',
-      value: 'github.com/abhishek',
-      href: 'https://github.com/',
+      value: 'github.com/sabhisheksingh',
+      href: 'https://github.com/sabhisheksingh',
       hoverColor: 'group-hover:text-emerald-400 group-hover:border-emerald-400/50'
     }
   ];
@@ -59,12 +59,13 @@ const Contact = () => {
         </div>
 
         <a 
-          href="/resume.pdf"
-          download
+          href="https://drive.google.com/file/d/1ZXEs831034G8uFCLIptdQX7XObWTQwVm/view?usp=sharing"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="View Resume"
           className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-gradient-to-r from-primary to-secondary text-white font-bold text-lg hover:shadow-[0_0_30px_rgba(99,102,241,0.4)] transition-all duration-300 hover:-translate-y-1"
         >
-          <Download size={20} />
-          Download Resume
+          View Resume
         </a>
       </div>
     </section>
