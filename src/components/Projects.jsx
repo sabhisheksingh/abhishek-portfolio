@@ -89,8 +89,10 @@ const Projects = () => {
           {projects.map((project, idx) => (
             <div 
               key={idx} 
-              className={`glass-card p-8 rounded-2xl flex flex-col h-full group transition-all duration-300 hover:-translate-y-2 relative overflow-hidden ${
-                project.featured ? 'border-primary/50 shadow-[0_0_30px_rgba(99,102,241,0.15)] ring-1 ring-primary/20 md:col-span-2' : 'hover:border-borderMuted/80'
+              className={`glass-card p-8 rounded-2xl flex flex-col h-full group transition-all duration-300 relative overflow-hidden ${
+                project.featured 
+                  ? 'bg-white border-2 border-primary shadow-[0_10px_40px_rgba(99,102,241,0.15)] hover:shadow-[0_20px_60px_rgba(99,102,241,0.25)] dark:bg-surface/80 dark:border dark:border-primary/50 dark:shadow-[0_0_30px_rgba(99,102,241,0.15)] dark:hover:shadow-[0_0_40px_rgba(99,102,241,0.25)] dark:ring-1 dark:ring-primary/20 md:col-span-2' 
+                  : 'hover:-translate-y-2 hover:border-borderMuted/80'
               }`}
             >
               {project.featured && (

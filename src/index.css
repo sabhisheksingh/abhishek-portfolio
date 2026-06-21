@@ -3,11 +3,37 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    /* Smoky White Light Mode Palette */
+    --background: 248 248 246; /* #F8F8F6 */
+    --surface: 255 255 255; /* #FFFFFF */
+    --borderMuted: 229 231 235; /* #E5E7EB */
+    
+    --primary: 99 102 241; /* #6366F1 */
+    --secondary: 34 211 238; /* #22D3EE */
+    
+    --textPrimary: 15 23 42; /* #0F172A */
+    --textMuted: 100 116 139; /* #64748B */
+  }
+
+  .dark {
+    /* Deep Navy Dark Mode Palette */
+    --background: 10 15 30; /* #0A0F1E */
+    --surface: 17 24 39; /* #111827 */
+    --borderMuted: 30 41 59; /* #1E293B */
+    
+    --primary: 99 102 241; /* #6366F1 */
+    --secondary: 34 211 238; /* #22D3EE */
+    
+    --textPrimary: 241 245 249; /* #F1F5F9 */
+    --textMuted: 148 163 184; /* #94A3B8 */
+  }
+
   html {
     scroll-behavior: smooth;
   }
   body {
-    @apply bg-background text-textPrimary font-body;
+    @apply bg-background text-textPrimary font-body transition-colors duration-300;
   }
   h1, h2, h3, h4, h5, h6 {
     @apply font-display tracking-tight;
@@ -19,10 +45,29 @@
 
 @layer utilities {
   .glass-card {
+    /* Light Mode Default */
+    @apply bg-white/80 backdrop-blur-xl border border-slate-200 shadow-lg transition-all duration-300;
+  }
+  
+  .dark .glass-card {
+    /* Dark Mode Override */
     @apply bg-surface/80 backdrop-blur-md border border-borderMuted/50 shadow-xl;
+  }
+  
+  .glass-card:hover {
+    @apply shadow-2xl scale-[1.02];
   }
   
   .text-gradient {
     @apply bg-clip-text text-transparent bg-gradient-primary;
+  }
+
+  .dot-grid {
+    background-image: radial-gradient(rgba(15, 23, 42, 0.1) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+  
+  .dark .dot-grid {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px);
   }
 }

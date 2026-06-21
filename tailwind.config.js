@@ -4,16 +4,17 @@ export default {
     "./index.html",
     "./src/**/*.{js,ts,jsx,tsx}",
   ],
+  darkMode: 'class',
   theme: {
     extend: {
       colors: {
-        background: '#0A0F1E',
-        surface: '#111827',
-        borderMuted: '#1E293B',
-        primary: '#6366F1',
-        secondary: '#22D3EE',
-        textPrimary: '#F1F5F9',
-        textMuted: '#94A3B8',
+        background: 'rgb(var(--background) / <alpha-value>)',
+        surface: 'rgb(var(--surface) / <alpha-value>)',
+        borderMuted: 'rgb(var(--borderMuted) / <alpha-value>)',
+        primary: 'rgb(var(--primary) / <alpha-value>)',
+        secondary: 'rgb(var(--secondary) / <alpha-value>)',
+        textPrimary: 'rgb(var(--textPrimary) / <alpha-value>)',
+        textMuted: 'rgb(var(--textMuted) / <alpha-value>)',
       },
       fontFamily: {
         display: ['Space Grotesk', 'sans-serif'],
@@ -21,7 +22,7 @@ export default {
         mono: ['JetBrains Mono', 'monospace'],
       },
       backgroundImage: {
-        'gradient-primary': 'linear-gradient(135deg, #6366F1, #22D3EE)',
+        'gradient-primary': 'linear-gradient(135deg, rgb(var(--primary)), rgb(var(--secondary)))',
       }
     },
   },

@@ -10,7 +10,7 @@ import Footer from './components/Footer';
 
 function App() {
   return (
-    <div className="min-h-screen bg-background relative selection:bg-primary/30 selection:text-white">
+    <div className="min-h-screen bg-background relative selection:bg-primary/30 selection:text-white transition-colors duration-300">
       {/* Global Background Glow */}
       <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden">
         <div className="absolute top-0 left-1/4 w-96 h-96 bg-primary/5 rounded-full blur-[150px]"></div>

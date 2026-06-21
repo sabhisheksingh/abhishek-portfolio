@@ -17,15 +17,12 @@ const Hero = () => {
     <section id="home" className="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
       {/* Background elements */}
       <div className="absolute inset-0 z-0">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(99,102,241,0.1)_0,rgba(10,15,30,1)_100%)]"></div>
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/20 rounded-full blur-[120px] opacity-50 mix-blend-screen"></div>
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] bg-secondary/20 rounded-full blur-[100px] opacity-40 mix-blend-screen translate-x-1/4"></div>
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(99,102,241,0.05)_0,rgba(248,248,246,1)_100%)] dark:bg-[radial-gradient(circle_at_center,rgba(99,102,241,0.1)_0,rgba(10,15,30,1)_100%)] transition-colors duration-300"></div>
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/20 dark:bg-primary/20 rounded-full blur-[120px] opacity-30 dark:opacity-50 mix-blend-multiply dark:mix-blend-screen transition-all duration-300"></div>
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] bg-secondary/20 dark:bg-secondary/20 rounded-full blur-[100px] opacity-20 dark:opacity-40 mix-blend-multiply dark:mix-blend-screen translate-x-1/4 transition-all duration-300"></div>
         
         {/* Subtle dot grid */}
-        <div className="absolute inset-0" style={{
-          backgroundImage: 'radial-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px)',
-          backgroundSize: '40px 40px'
-        }}></div>
+        <div className="absolute inset-0 dot-grid transition-colors duration-300"></div>
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
